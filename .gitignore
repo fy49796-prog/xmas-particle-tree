@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# 第三方插件：MediaPipe.tox 需要自己下载放进 toxes/（见 README）
+toxes/*.tox
+
+# 录制输出、TD 自动备份
+成片/
+Backup/
+*.mov
+CrashAutoSave*
